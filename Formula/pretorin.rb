@@ -21,13 +21,13 @@
 class Pretorin < Formula
   desc "Compliance automation CLI and MCP server"
   homepage "https://pretorin.com"
-  version "0.30.22"
+  version "0.30.23"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/pretorin-ai/homebrew-tap/releases/download/v0.30.22/pretorin-0.30.22-macos-arm64.tar.gz"
-      sha256 "1a8526ffc733726ef5f3988f4a49ef4792e5a02ffed8342bd7edb619550065a7"
+      url "https://github.com/pretorin-ai/homebrew-tap/releases/download/v0.30.23/pretorin-0.30.23-macos-arm64.tar.gz"
+      sha256 "ac94d1659586776423f9f98f2b5e4e270a51ca6528fd28752e5714e43470fc24"
     end
     # No Intel macOS binary is built. Fail with a clear, actionable message at
     # formula-eval time instead of an opaque "undefined url" error.
@@ -38,8 +38,8 @@ class Pretorin < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/pretorin-ai/homebrew-tap/releases/download/v0.30.22/pretorin-0.30.22-linux-x86_64"
-      sha256 "8610a59c96e1728a6d620506ddd8c17d1662de8372611c38c7c865b86f450c41"
+      url "https://github.com/pretorin-ai/homebrew-tap/releases/download/v0.30.23/pretorin-0.30.23-linux-x86_64"
+      sha256 "3f29434e75962e010bec6ddd1b4948b268096de2ce4a484b0dc9beff1ea32cbc"
     end
     # No ARM Linux (aarch64) binary is built. Same clear-failure guard.
     on_arm do
